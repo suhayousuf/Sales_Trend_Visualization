@@ -1,0 +1,123 @@
+Date,Product,Category,Region,Sales,Units,Profit,Channel
+2025-01-01,Wireless Mouse,Electronics,North,650.0,1,190.0,Online
+2025-01-04,Coffee Maker,Home,South,12800.0,4,3600.0,Distributor
+2025-01-07,Desk Lamp,Home,East,6650.0,7,1960.0,Marketplace
+2025-01-10,Keyboard,Electronics,West,2400.0,2,720.0,Retail Store
+2025-01-13,USB Hub,Electronics,North,7250.0,5,2100.0,Online
+2025-01-16,Headphones,Electronics,South,17600.0,8,5200.0,Distributor
+2025-01-19,Backpack,Lifestyle,East,5400.0,3,1560.0,Marketplace
+2025-01-22,Wireless Mouse,Electronics,West,3900.0,6,1140.0,Retail Store
+2025-01-25,Phone Stand,Accessories,North,550.0,1,170.0,Online
+2025-01-28,Notebook Set,Stationery,South,1200.0,4,440.0,Distributor
+2025-01-31,Water Bottle,Lifestyle,East,3150.0,7,980.0,Marketplace
+2025-02-03,USB Hub,Electronics,West,2900.0,2,840.0,Retail Store
+2025-02-06,Coffee Maker,Home,North,16000.0,5,4500.0,Online
+2025-02-09,Desk Lamp,Home,South,7600.0,8,2240.0,Distributor
+2025-02-12,Keyboard,Electronics,East,3600.0,3,1080.0,Marketplace
+2025-02-15,Phone Stand,Accessories,West,3300.0,6,1020.0,Retail Store
+2025-02-18,Headphones,Electronics,North,2200.0,1,650.0,Online
+2025-02-21,Backpack,Lifestyle,South,7200.0,4,2080.0,Distributor
+2025-02-24,Wireless Mouse,Electronics,East,4550.0,7,1330.0,Marketplace
+2025-02-27,Coffee Maker,Home,West,6400.0,2,1800.0,Retail Store
+2025-03-02,Notebook Set,Stationery,North,1500.0,5,550.0,Online
+2025-03-05,Water Bottle,Lifestyle,South,3600.0,8,1120.0,Distributor
+2025-03-08,USB Hub,Electronics,East,4350.0,3,1260.0,Marketplace
+2025-03-11,Headphones,Electronics,West,13200.0,6,3900.0,Retail Store
+2025-03-14,Desk Lamp,Home,North,950.0,1,280.0,Online
+2025-03-17,Keyboard,Electronics,South,4800.0,4,1440.0,Distributor
+2025-03-20,Phone Stand,Accessories,East,3850.0,7,1190.0,Marketplace
+2025-03-23,Notebook Set,Stationery,West,600.0,2,220.0,Retail Store
+2025-03-26,Backpack,Lifestyle,North,9000.0,5,2600.0,Online
+2025-03-29,Wireless Mouse,Electronics,South,5200.0,8,1520.0,Distributor
+2025-04-01,Coffee Maker,Home,East,9600.0,3,2700.0,Marketplace
+2025-04-04,Desk Lamp,Home,West,5700.0,6,1680.0,Retail Store
+2025-04-07,Water Bottle,Lifestyle,North,450.0,1,140.0,Online
+2025-04-10,USB Hub,Electronics,South,5800.0,4,1680.0,Distributor
+2025-04-13,Headphones,Electronics,East,15400.0,7,4550.0,Marketplace
+2025-04-16,Backpack,Lifestyle,West,3600.0,2,1040.0,Retail Store
+2025-04-19,Keyboard,Electronics,North,6000.0,5,1800.0,Online
+2025-04-22,Phone Stand,Accessories,South,4400.0,8,1360.0,Distributor
+2025-04-25,Notebook Set,Stationery,East,900.0,3,330.0,Marketplace
+2025-04-28,Water Bottle,Lifestyle,West,2700.0,6,840.0,Retail Store
+2025-05-01,Wireless Mouse,Electronics,North,702.0,1,205.2,Online
+2025-05-04,Coffee Maker,Home,South,13824.0,4,3888.0,Distributor
+2025-05-07,Desk Lamp,Home,East,7182.0,7,2116.8,Marketplace
+2025-05-10,Keyboard,Electronics,West,2592.0,2,777.6,Retail Store
+2025-05-13,USB Hub,Electronics,North,7830.0,5,2268.0,Online
+2025-05-16,Headphones,Electronics,South,19008.0,8,5616.0,Distributor
+2025-05-19,Backpack,Lifestyle,East,5832.0,3,1684.8,Marketplace
+2025-05-22,Wireless Mouse,Electronics,West,4212.0,6,1231.2,Retail Store
+2025-05-25,Phone Stand,Accessories,North,594.0,1,183.6,Online
+2025-05-28,Notebook Set,Stationery,South,1296.0,4,475.2,Distributor
+2025-05-31,Water Bottle,Lifestyle,East,3402.0,7,1058.4,Marketplace
+2025-06-03,USB Hub,Electronics,West,3132.0,2,907.2,Retail Store
+2025-06-06,Coffee Maker,Home,North,17280.0,5,4860.0,Online
+2025-06-09,Desk Lamp,Home,South,8208.0,8,2419.2,Distributor
+2025-06-12,Keyboard,Electronics,East,3888.0,3,1166.4,Marketplace
+2025-06-15,Phone Stand,Accessories,West,3564.0,6,1101.6,Retail Store
+2025-06-18,Headphones,Electronics,North,2376.0,1,702.0,Online
+2025-06-21,Backpack,Lifestyle,South,7776.0,4,2246.4,Distributor
+2025-06-24,Wireless Mouse,Electronics,East,4914.0,7,1436.4,Marketplace
+2025-06-27,Coffee Maker,Home,West,6912.0,2,1944.0,Retail Store
+2025-06-30,Notebook Set,Stationery,North,1620.0,5,594.0,Online
+2025-07-03,Water Bottle,Lifestyle,South,3600.0,8,1120.0,Distributor
+2025-07-06,USB Hub,Electronics,East,4350.0,3,1260.0,Marketplace
+2025-07-09,Headphones,Electronics,West,13200.0,6,3900.0,Retail Store
+2025-07-12,Desk Lamp,Home,North,950.0,1,280.0,Online
+2025-07-15,Keyboard,Electronics,South,4800.0,4,1440.0,Distributor
+2025-07-18,Phone Stand,Accessories,East,3850.0,7,1190.0,Marketplace
+2025-07-21,Notebook Set,Stationery,West,600.0,2,220.0,Retail Store
+2025-07-24,Backpack,Lifestyle,North,9000.0,5,2600.0,Online
+2025-07-27,Wireless Mouse,Electronics,South,5200.0,8,1520.0,Distributor
+2025-07-30,Coffee Maker,Home,East,9600.0,3,2700.0,Marketplace
+2025-08-02,Desk Lamp,Home,West,5700.0,6,1680.0,Retail Store
+2025-08-05,Water Bottle,Lifestyle,North,450.0,1,140.0,Online
+2025-08-08,USB Hub,Electronics,South,5800.0,4,1680.0,Distributor
+2025-08-11,Headphones,Electronics,East,15400.0,7,4550.0,Marketplace
+2025-08-14,Backpack,Lifestyle,West,3600.0,2,1040.0,Retail Store
+2025-08-17,Keyboard,Electronics,North,6000.0,5,1800.0,Online
+2025-08-20,Phone Stand,Accessories,South,4400.0,8,1360.0,Distributor
+2025-08-23,Notebook Set,Stationery,East,900.0,3,330.0,Marketplace
+2025-08-26,Water Bottle,Lifestyle,West,2700.0,6,840.0,Retail Store
+2025-08-29,Wireless Mouse,Electronics,North,650.0,1,190.0,Online
+2025-09-01,Coffee Maker,Home,South,12800.0,4,3600.0,Distributor
+2025-09-04,Desk Lamp,Home,East,6650.0,7,1960.0,Marketplace
+2025-09-07,Keyboard,Electronics,West,2400.0,2,720.0,Retail Store
+2025-09-10,USB Hub,Electronics,North,7250.0,5,2100.0,Online
+2025-09-13,Headphones,Electronics,South,17600.0,8,5200.0,Distributor
+2025-09-16,Backpack,Lifestyle,East,5400.0,3,1560.0,Marketplace
+2025-09-19,Wireless Mouse,Electronics,West,3900.0,6,1140.0,Retail Store
+2025-09-22,Phone Stand,Accessories,North,550.0,1,170.0,Online
+2025-09-25,Notebook Set,Stationery,South,1200.0,4,440.0,Distributor
+2025-09-28,Water Bottle,Lifestyle,East,3150.0,7,980.0,Marketplace
+2025-10-01,USB Hub,Electronics,West,3422.0,2,991.2,Retail Store
+2025-10-04,Coffee Maker,Home,North,18880.0,5,5310.0,Online
+2025-10-07,Desk Lamp,Home,South,8968.0,8,2643.2,Distributor
+2025-10-10,Keyboard,Electronics,East,4248.0,3,1274.4,Marketplace
+2025-10-13,Phone Stand,Accessories,West,3894.0,6,1203.6,Retail Store
+2025-10-16,Headphones,Electronics,North,2596.0,1,767.0,Online
+2025-10-19,Backpack,Lifestyle,South,8496.0,4,2454.4,Distributor
+2025-10-22,Wireless Mouse,Electronics,East,5369.0,7,1569.4,Marketplace
+2025-10-25,Coffee Maker,Home,West,7552.0,2,2124.0,Retail Store
+2025-10-28,Notebook Set,Stationery,North,1770.0,5,649.0,Online
+2025-10-31,Water Bottle,Lifestyle,South,4248.0,8,1321.6,Distributor
+2025-11-03,USB Hub,Electronics,East,5133.0,3,1486.8,Marketplace
+2025-11-06,Headphones,Electronics,West,15576.0,6,4602.0,Retail Store
+2025-11-09,Desk Lamp,Home,North,1121.0,1,330.4,Online
+2025-11-12,Keyboard,Electronics,South,5664.0,4,1699.2,Distributor
+2025-11-15,Phone Stand,Accessories,East,4543.0,7,1404.2,Marketplace
+2025-11-18,Notebook Set,Stationery,West,708.0,2,259.6,Retail Store
+2025-11-21,Backpack,Lifestyle,North,10620.0,5,3068.0,Online
+2025-11-24,Wireless Mouse,Electronics,South,6136.0,8,1793.6,Distributor
+2025-11-27,Coffee Maker,Home,East,11328.0,3,3186.0,Marketplace
+2025-11-30,Desk Lamp,Home,West,6726.0,6,1982.4,Retail Store
+2025-12-03,Water Bottle,Lifestyle,North,531.0,1,165.2,Online
+2025-12-06,USB Hub,Electronics,South,6844.0,4,1982.4,Distributor
+2025-12-09,Headphones,Electronics,East,18172.0,7,5369.0,Marketplace
+2025-12-12,Backpack,Lifestyle,West,4248.0,2,1227.2,Retail Store
+2025-12-15,Keyboard,Electronics,North,7080.0,5,2124.0,Online
+2025-12-18,Phone Stand,Accessories,South,5192.0,8,1604.8,Distributor
+2025-12-21,Notebook Set,Stationery,East,1062.0,3,389.4,Marketplace
+2025-12-24,Water Bottle,Lifestyle,West,3186.0,6,991.2,Retail Store
+2025-12-27,Wireless Mouse,Electronics,North,767.0,1,224.2,Online
+2025-12-30,Coffee Maker,Home,South,15104.0,4,4248.0,Distributor
